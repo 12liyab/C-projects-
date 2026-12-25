@@ -55,3 +55,14 @@ greet_user "Sam"
 
 
  #Practical Mini-Script: Simple Backup
+#!/bin/bash
+
+source_dir="./my_folder"
+backup_dir="./backup_$(date +%Y%m%d)"
+
+if [ -d "$source_dir" ]; then
+    cp -r "$source_dir" "$backup_dir"
+    echo "Backup saved to $backup_dir"
+else
+    echo "Error: $source_dir does not exist."
+fi
