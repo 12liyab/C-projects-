@@ -1,7 +1,7 @@
 #!/bin/bash
 # Ask for a name and greet the user
 echo "What is your name?"
-read 
+read user_name
 echo "Hello, $user_name!"
 
 
