@@ -2,7 +2,7 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 
- Total_marks
+na Total_marks
 {
     public partial class MainForm : Form
     {
