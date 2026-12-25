@@ -11,7 +11,7 @@ echo "Hello, $user_name!"
 app_name="MyProject"
 current_date=$(date +%Y-%m-%d)
 
-echo "Building $app_name on $current_"
+echo "Building $app_name on $current_da"
 
 
 #Conditional Statements (if /else )
