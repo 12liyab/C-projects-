@@ -40,3 +40,6 @@ while [ $count -le 3 ]; do
     echo "Attempt #$count"
     ((count++))
 done
+
+
+#Functions 
