@@ -43,3 +43,12 @@ done
 
 
 #Functions 
+#!/bin/bash
+
+greet_user() {
+    local name=$1  # $1 is the first argument passed to the function
+    echo "Welcome back, $name!"
+}
+
+greet_user "Alex"
+greet_user "Sam"
