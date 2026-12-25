@@ -52,3 +52,6 @@ greet_user() {
 
 greet_user "Alex"
 greet_user "Sam"
+
+
+ #Practical Mini-Script: Simple Backup
