@@ -25,3 +25,5 @@ else
     echo "$file not found. Creating it now..."
     touch "$file"
 fi
+
+# Loops (for & while)
