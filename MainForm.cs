@@ -2,7 +2,7 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 
-namesp Total_marks
+namespac Total_marks
 {
     public partial class MainForm : Form
     {
