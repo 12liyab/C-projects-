@@ -15,7 +15,7 @@ namespace Total_marks
         private TextBox txtExamScore;
         private Label lblResult;
 
-        publ MainForm()
+        public MainForm()
         {
             InitializeComponent();
         }
