@@ -27,3 +27,16 @@ else
 fi
 
 # Loops (for & while)
+#!/bin/bash
+
+# Loop through all .txt files in the current folder
+for item in *.txt; do
+    echo "Processing: $item"
+done
+
+# Count from 1 to 3
+count=1
+while [ $count -le 3 ]; do
+    echo "Attempt #$count"
+    ((count++))
+done
