@@ -28,7 +28,7 @@ struct LoginUser {
 #[post("/new")]
 pub async fn create_user(data: web::Json<CreateUser>, state: web::Data<AppState>) -> Json<User> {
     let user_name = data.into_inner().name;
-    let mut u = state.users.lock().unwrap();
+    let mut users = state.users.lock().unwrap();
 
     // TODO: prevent two users from using the same name or check the name before creating to make sure the name is unique
     let new_user = User {
