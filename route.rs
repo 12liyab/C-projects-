@@ -3,7 +3,7 @@ use actix_web::{
     web::{self, Json},
 };
 
-use crate::{AppState, User};
+ crate::{AppState, User};
 use serde::Deserialize;
 pub fn routes(cfg: &mut web::ServiceConfig) {
     cfg.service(
