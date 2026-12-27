@@ -97,3 +97,4 @@ for file in *.txt; do
     log_message "Backed up $file"
 done
 
+#How to Run It
