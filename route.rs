@@ -18,7 +18,7 @@ pub fn routes(cfg: &mut web::ServiceConfig) {
 
 #[derive(Debug, Deserialize)]
 struct CreateUser {
-    name: ,
+    name: String,
 }
 
 #[derive(Debug, Deserialize)]
