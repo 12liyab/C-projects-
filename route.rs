@@ -5,7 +5,7 @@ use actix_web::{
 
 use crate::{AppState, User};
 use serde::Deserialize;
-pub fn routes(cfg: &mut web::ServiceConfig) {
+ fn routes(cfg: &mut web::ServiceConfig) {
     cfg.service(
         web::scope("/api").service(
             web::scope("/users")
