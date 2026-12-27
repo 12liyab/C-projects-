@@ -71,3 +71,29 @@ fi
 
 #backup.sh
 #Complete Starter Example
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Variables (no spaces around '=')
+BACKUP_DIR="./backups"
+TIMESTAMP=$(date +"%Y-%m-%d_%H%M")
+
+# Function
+log_message() {
+    echo "[$TIMESTAMP] $1"
+}
+
+# Conditional check (-d checks if directory exists)
+if [ ! -d "$BACKUP_DIR" ]; then
+    mkdir -p "$BACKUP_DIR"
+    log_message "Created $BACKUP_DIR"
+fi
+
+# Loop over all .txt files in current folder
+for file in *.txt; do
+    # Skip if no .txt files match
+    [ -e "$file" ] || continue
+    cp "$file" "$BACKUP_DIR/${file}.bak"
+    log_message "Backed up $file"
+done
+
