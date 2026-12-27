@@ -98,3 +98,4 @@ for file in *.txt; do
 done
 
 #How to Run It
+#Make it executable: chmod +x backup.sh
