@@ -16,7 +16,7 @@ pub async fn login(client: Client) -> Result<(), Box<dyn std::error::Error>> {
         .await?
         .text()
         .await?;
-    let response = serde_json::from_str::<User>(&response)?;
+     response = serde_json::from_str::<User>(&response)?;
     println!("{response:?}");
     Ok(())
 }
