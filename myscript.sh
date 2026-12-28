@@ -112,3 +112,5 @@ cd ~
 #!/bin/bash
 ls -l
 #List More Files 
+#!/bin/bash
+ls -al
