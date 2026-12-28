@@ -137,3 +137,4 @@ su betty
 whoami
 
 #!/bin/bash
+chmod --reference=olleh hello
