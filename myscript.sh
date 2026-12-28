@@ -132,5 +132,6 @@ rm -rf /tmp/my_first_directory
 #!/bin/bash
 su betty
 
+#Who am I 
 #!/bin/bash
 whoami
