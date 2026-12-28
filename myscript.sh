@@ -100,3 +100,9 @@ done
 #How to Run It
 #Make it executable: chmod +x backup.sh
 #Execute it: ./backup.sh (or run directly without chmod via bash backup.sh)
+
+#New Shell Scripts
+#Copy_html
+#!/bin/bash
+cp -u *.html ..
+
