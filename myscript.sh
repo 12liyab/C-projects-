@@ -141,3 +141,4 @@ whoami
 chmod --reference=olleh hello
 
 #directories_permissions
+#!/bin/bash
