@@ -115,3 +115,5 @@ ls -l
 #!/bin/bash
 ls -al
 #first directory 
+#!/bin/bash
+mkdir /tmp/my_first_directory/
