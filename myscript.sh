@@ -109,3 +109,5 @@ cp -u *.html ..
 #!/bin/bash
 cd ~
 #List Files
+#!/bin/bash
+ls -l
