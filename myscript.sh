@@ -136,5 +136,6 @@ su betty
 #!/bin/bash
 whoami
 
+#-mirror_permissions
 #!/bin/bash
 chmod --reference=olleh hello
