@@ -106,4 +106,5 @@ done
 #!/bin/bash
 cp -u *.html ..
 #Bring me home command 
-
+#!/bin/bash
+cd ~
