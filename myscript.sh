@@ -133,3 +133,4 @@ rm -rf /tmp/my_first_directory
 su betty
 
 #!/bin/bash
+whoami
