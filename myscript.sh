@@ -143,3 +143,6 @@ chmod --reference=olleh hello
 #directories_permissions
 #!/bin/bash
 chmod -R +111 */
+
+
+#!/bin/bash
