@@ -139,3 +139,5 @@ whoami
 #-mirror_permissions
 #!/bin/bash
 chmod --reference=olleh hello
+
+#directories_permissions
