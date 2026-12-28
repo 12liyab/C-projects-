@@ -124,3 +124,4 @@ mv /tmp/betty /tmp/my_first_directory/betty
 #!/bin/bash
 rm /tmp/my_first_directory/betty
 #First dir delete
+#!/bin/bash
